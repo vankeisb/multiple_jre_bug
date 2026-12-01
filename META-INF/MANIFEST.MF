@@ -1,0 +1,12 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: Multiple_jre_bug
+Bundle-SymbolicName: multiple_jre_bug;singleton:=true
+Bundle-Version: 1.0.0.qualifier
+Bundle-Activator: multiple_jre_bug.Activator
+Require-Bundle: org.eclipse.core.runtime;bundle-version="3.35.0",
+ org.eclipse.jdt.launching;bundle-version="3.24.300",
+ org.eclipse.ui;bundle-version="3.209.100"
+Bundle-RequiredExecutionEnvironment: JavaSE-21
+Automatic-Module-Name: multiple.jre.bug
+Bundle-ActivationPolicy: lazy
